@@ -1,6 +1,6 @@
 # Troubleshooting
 
-[[Home](https://github.com/oocumu/teum-planner/wiki/Home)](https://github.com/oocumu/teum-planner/wiki/Home) · [[Getting Started](https://github.com/oocumu/teum-planner/wiki/Getting-Started)](https://github.com/oocumu/teum-planner/wiki/Getting-Started) · [[Development Guide](https://github.com/oocumu/teum-planner/wiki/Development-Guide)](https://github.com/oocumu/teum-planner/wiki/Development-Guide) · **Troubleshooting**
+[Home](https://github.com/oocumu/teum-planner/wiki/Home) · [Getting Started](https://github.com/oocumu/teum-planner/wiki/Getting-Started) · [Development Guide](https://github.com/oocumu/teum-planner/wiki/Development-Guide) · **Troubleshooting**
 
 해결되지 않는 문제는 [[Discussions › Q&A](https://github.com/oocumu/teum-planner/discussions)](https://github.com/oocumu/teum-planner/discussions)에 남겨 주세요.
 
