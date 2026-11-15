@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Getting Started</h1>
-<p><a href="https://claude.ai/chat/Home">Home</a> · <strong>Getting Started</strong> · <a href="https://claude.ai/chat/Development-Guide">Development Guide</a> · <a href="https://claude.ai/chat/Troubleshooting">Troubleshooting</a></p>
+<p><a href="https://github.com/oocumu/teum-planner/wiki/Home">Home</a> · <strong>Getting Started</strong> · <a href="https://github.com/oocumu/teum-planner/wiki/Development-Guide">Development Guide</a> · <a href="https://github.com/oocumu/teum-planner/wiki/Troubleshooting">Troubleshooting</a></p>
 <h2>1. 준비물</h2>
 
 도구 | 버전
@@ -34,13 +34,13 @@ npm run verify
 <p><code>dist/</code>에 GitHub Pages에 올릴 정적 파일이 생성됩니다.</p>
 <h2>다음 단계</h2>
 <ul>
-<li>코드 수정과 기여 규칙: <a href="https://claude.ai/chat/Development-Guide">Development Guide</a></li>
-<li>설치·실행 오류: <a href="https://claude.ai/chat/Troubleshooting">Troubleshooting</a></li>
+<li>코드 수정과 기여 규칙: <a href="https://github.com/oocumu/teum-planner/wiki/Development-Guide">Development Guide</a></li>
+<li>설치·실행 오류: <a href="https://github.com/oocumu/teum-planner/wiki/Troubleshooting">Troubleshooting</a></li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html># Getting Started
 
-[[Home](https://claude.ai/chat/Home)](Home) · **Getting Started** · [[Development Guide](https://claude.ai/chat/Development-Guide)](Development-Guide) · [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)
+[[Home](https://github.com/oocumu/teum-planner/wiki/Home)](https://github.com/oocumu/teum-planner/wiki/Home) · **Getting Started** · [[Development Guide](https://github.com/oocumu/teum-planner/wiki/Development-Guide)](https://github.com/oocumu/teum-planner/wiki/Development-Guide) · [[Troubleshooting](https://github.com/oocumu/teum-planner/wiki/Troubleshooting)](https://github.com/oocumu/teum-planner/wiki/Troubleshooting)
 
 ## 1. 준비물
 
@@ -91,5 +91,5 @@ npm run verify
 
 ## 다음 단계
 
-- 코드 수정과 기여 규칙: [[Development Guide](https://claude.ai/chat/Development-Guide)](Development-Guide)
-- 설치·실행 오류: [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)
+- 코드 수정과 기여 규칙: [[Development Guide](https://github.com/oocumu/teum-planner/wiki/Development-Guide)](https://github.com/oocumu/teum-planner/wiki/Development-Guide)
+- 설치·실행 오류: [[Troubleshooting](https://github.com/oocumu/teum-planner/wiki/Troubleshooting)](https://github.com/oocumu/teum-planner/wiki/Troubleshooting)
